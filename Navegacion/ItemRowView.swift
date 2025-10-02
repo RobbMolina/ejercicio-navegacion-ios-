@@ -2,6 +2,7 @@ import SwiftUI
 
 
 struct ItemRowView: View {
+
     var body: some View {
         NavigationStack {
             NavigationLink(destination:ItemDetailsView()){
@@ -18,8 +19,6 @@ struct ItemRowView: View {
             }
             
         }
-        
-        
     }
 }
 

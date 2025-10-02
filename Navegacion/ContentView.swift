@@ -11,8 +11,8 @@ struct ContentView: View {
     var body: some View {
         VStack{
             Text("Bienvenido a mercado libre")
-                .font(.largeTitle)
-                .padding(.horizontal)
+                .font(.title)
+                .padding()
                 .foregroundStyle(.white)
                 .fontWeight(.bold)
             VStack{

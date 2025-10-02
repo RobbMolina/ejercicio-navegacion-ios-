@@ -11,7 +11,6 @@ struct Vista2: View {
     var body: some View {
         ScrollView(.vertical){
             VStack{
-                
                 VStack{
                     ItemRowView()
                     ItemRowView()
